@@ -9,7 +9,7 @@ export default function Home() {
       <Header />
       <main className="flex-1 container mx-auto p-4 md:p-8">
         <div className="flex flex-col gap-4 h-full">
-          <h2 className="font-headline text-3xl font-bold text-primary tracking-tight">
+          <h2 className="font-headline text-3xl font-bold tracking-tight">
             Medical Camps
           </h2>
           <p className="text-muted-foreground">
