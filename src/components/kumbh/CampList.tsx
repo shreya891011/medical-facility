@@ -8,8 +8,8 @@ interface CampListProps {
 
 export function CampList({ camps }: CampListProps) {
   return (
-    <ScrollArea className="h-[calc(100vh-250px)]">
-      <div className="flex flex-col gap-4 pr-4">
+    <ScrollArea className="h-full">
+      <div className="flex flex-col gap-4 p-4">
         {camps.map((camp) => (
           <CampCard key={camp.id} camp={camp} />
         ))}
