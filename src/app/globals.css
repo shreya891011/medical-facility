@@ -10,20 +10,20 @@
     --card-foreground: 25 35% 25%;
     --popover: 35 100% 98%;
     --popover-foreground: 25 35% 25%;
-    --primary: 35 95% 55%; /* saffron */
-    --primary-foreground: 25 35% 15%;
+    --primary: 30 90% 45%; /* dark saffron */
+    --primary-foreground: 35 100% 96%;
     --secondary: 35 90% 85%; /* light saffron */
     --secondary-foreground: 25 35% 25%;
     --muted: 35 90% 92%;
     --muted-foreground: 25 35% 45%;
-    --accent: 35 95% 55%; /* saffron */
+    --accent: 30 90% 45%; /* dark saffron */
     --accent-foreground: 35 100% 96%;
     --destructive: 0 72% 51%;
     --destructive-foreground: 0 0% 98%;
     --border: 35 80% 80%;
     --input: 35 80% 85%;
-    --ring: 35 95% 55%;
-    --chart-1: 35 95% 55%;
+    --ring: 30 90% 45%;
+    --chart-1: 30 90% 45%;
     --chart-2: 25 60% 45%;
     --chart-3: 35 90% 85%;
     --chart-4: 25 60% 65%;
@@ -31,12 +31,12 @@
     --radius: 0.5rem;
     --sidebar-background: 35 100% 98%;
     --sidebar-foreground: 25 35% 25%;
-    --sidebar-primary: 35 95% 55%;
-    --sidebar-primary-foreground: 25 35% 15%;
+    --sidebar-primary: 30 90% 45%;
+    --sidebar-primary-foreground: 35 100% 96%;
     --sidebar-accent: 35 90% 92%;
     --sidebar-accent-foreground: 25 35% 25%;
     --sidebar-border: 35 80% 80%;
-    --sidebar-ring: 35 95% 55%;
+    --sidebar-ring: 30 90% 45%;
   }
   .dark {
     --background: 25 25% 12%; /* dark brown */
@@ -45,32 +45,32 @@
     --card-foreground: 35 100% 96%;
     --popover: 25 25% 12%;
     --popover-foreground: 35 100% 96%;
-    --primary: 35 95% 55%; /* saffron */
-    --primary-foreground: 25 35% 15%;
-    --secondary: 35 95% 30%; /* darker saffron */
+    --primary: 30 90% 45%; /* dark saffron */
+    --primary-foreground: 35 100% 96%;
+    --secondary: 30 90% 25%; /* darker saffron */
     --secondary-foreground: 35 100% 96%;
-    --muted: 35 95% 20%;
+    --muted: 30 90% 20%;
     --muted-foreground: 35 100% 80%;
-    --accent: 35 95% 55%; /* saffron */
-    --accent-foreground: 25 35% 15%;
+    --accent: 30 90% 45%; /* dark saffron */
+    --accent-foreground: 35 100% 96%;
     --destructive: 0 63% 31%;
     --destructive-foreground: 0 0% 98%;
-    --border: 35 95% 25%;
-    --input: 35 95% 25%;
-    --ring: 35 95% 55%;
-    --chart-1: 35 95% 55%;
+    --border: 30 90% 25%;
+    --input: 30 90% 25%;
+    --ring: 30 90% 45%;
+    --chart-1: 30 90% 45%;
     --chart-2: 25 60% 45%;
     --chart-3: 35 90% 85%;
     --chart-4: 25 60% 65%;
     --chart-5: 35 95% 75%;
     --sidebar-background: 25 25% 15%;
     --sidebar-foreground: 35 100% 96%;
-    --sidebar-primary: 35 95% 55%;
-    --sidebar-primary-foreground: 25 35% 15%;
-    --sidebar-accent: 35 95% 20%;
+    --sidebar-primary: 30 90% 45%;
+    --sidebar-primary-foreground: 35 100% 96%;
+    --sidebar-accent: 30 90% 20%;
     --sidebar-accent-foreground: 35 100% 96%;
-    --sidebar-border: 35 95% 25%;
-    --sidebar-ring: 35 95% 55%;
+    --sidebar-border: 30 90% 25%;
+    --sidebar-ring: 30 90% 45%;
   }
 }
 
