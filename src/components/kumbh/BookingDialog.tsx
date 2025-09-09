@@ -1,6 +1,6 @@
 "use client";
 
-import { useFormState } from "react-dom";
+import { useActionState } from "react";
 import { useEffect, useState, useRef } from "react";
 import { bookBedAction } from "@/lib/actions";
 import { Button } from "@/components/ui/button";
@@ -34,7 +34,7 @@ const initialState = {
 };
 
 export function BookingDialog({ camp, children }: BookingDialogProps) {
-  const [state, formAction] = useFormState(bookBedAction, initialState);
+  const [state, formAction] = useActionState(bookBedAction, initialState);
   const [isOpen, setIsOpen] = useState(false);
   const { toast } = useToast();
   const formRef = useRef<HTMLFormElement>(null);
